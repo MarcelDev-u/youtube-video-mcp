@@ -1,0 +1,16 @@
+.venv/
+.release-check/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-*
+/frame.jpg

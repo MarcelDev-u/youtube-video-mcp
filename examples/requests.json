@@ -1,0 +1,31 @@
+[
+  {
+    "tool": "get_transcript",
+    "arguments": {
+      "video": "WUvTyaaNkzM",
+      "source": "captions",
+      "start": 120,
+      "end": 360,
+      "limit": 150
+    }
+  },
+  {
+    "tool": "find_quotes",
+    "arguments": {
+      "video": "WUvTyaaNkzM",
+      "start": 120,
+      "end": 360,
+      "query": "ring area approximate thinner radius circumference dr",
+      "limit": 2
+    }
+  },
+  {
+    "tool": "storyboard",
+    "arguments": {
+      "video": "jNQXAC9IVRw",
+      "start": 1,
+      "end": 17,
+      "count": 6
+    }
+  }
+]

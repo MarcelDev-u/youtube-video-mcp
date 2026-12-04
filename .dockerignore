@@ -1,0 +1,10 @@
+.git
+.venv
+.release-check
+**/__pycache__
+**/*.pyc
+build
+dist
+.env
+.env.*
+**/*.sqlite3*

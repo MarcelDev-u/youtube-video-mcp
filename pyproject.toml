@@ -1,0 +1,48 @@
+[project]
+name = "youtube-video-mcp"
+version = "0.3.0"
+description = "Inspect public YouTube video, audio, and transcripts over MCP without API keys"
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["mcp", "youtube", "video", "captions"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+]
+dependencies = ["av>=14,<19", "mcp>=1.26,<2", "pillow>=10,<13", "yt-dlp[default]>=2026.11.23"]
+
+[project.scripts]
+youtube-video-mcp = "youtube_mcp:main"
+youtube-video = "youtube_mcp.runner:main"
+
+[dependency-groups]
+dev = ["black>=26.5,<27", "flake8>=7.3,<8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/youtube_mcp"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src/youtube_mcp",
+    "/tests",
+    "/scripts",
+    "/examples",
+    "/docs",
+    "/.flake8",
+    "/.dockerignore",
+    "/Dockerfile",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/pyproject.toml",
+    "/uv.lock",
+]
+exclude = ["**/__pycache__", "**/*.pyc"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
