@@ -19,7 +19,7 @@ uv venv --python 3.11 .release-check
 uv pip install --python .release-check/bin/python dist/youtube_video_mcp-0.3.0-py3-none-any.whl
 .release-check/bin/python scripts/smoke_test.py \
   --command .release-check/bin/youtube-video-mcp
-.release-check/bin/youtube-video tools
+.release-check/bin/youtube-video --server .release-check/bin/youtube-video-mcp tools
 ```
 
 Use `--live` to check YouTube metadata, video, and caption access. The smoke test reports caption status separately.

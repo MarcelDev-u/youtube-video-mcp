@@ -52,7 +52,7 @@ jobs:
           uv venv --python 3.11 .release-check
           uv pip install --python .release-check/bin/python dist/*.whl
           .release-check/bin/python scripts/smoke_test.py --command .release-check/bin/youtube-video-mcp
-          .release-check/bin/youtube-video tools > /dev/null
+          .release-check/bin/youtube-video --server .release-check/bin/youtube-video-mcp tools > /dev/null
           uv run --script dist/youtube-video.py --server .release-check/bin/youtube-video-mcp tools > /dev/null
       - name: Generate checksums
         working-directory: dist
